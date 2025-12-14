@@ -1,0 +1,44 @@
+# ============================================
+# REQUIREMENTS.TXT - Backend LuisitoIA
+# Actualizado: Diciembre 2025
+# ============================================
+
+# --- FRAMEWORK WEB ---
+fastapi==0.124.0
+uvicorn[standard]==0.38.0
+
+# --- LANGCHAIN ECOSYSTEM (v1.x - Octubre 2025) ---
+# Core LangChain framework
+langchain==1.1.3
+langchain-core==1.1.3
+
+# LangChain OpenAI integration
+langchain-openai==1.1.1
+
+# LangGraph para agentes con estado
+langgraph==1.0.4
+
+# --- MODELOS Y EMBEDDINGS ---
+# OpenAI SDK (compatible con GPT-5-nano)
+openai>=1.58.1
+
+# --- BASE DE DATOS VECTORIAL ---
+# Qdrant Client (versión 1.16.1 - Noviembre 2025)
+qdrant-client==1.16.1
+
+# --- VALIDACIÓN DE DATOS ---
+# Pydantic v2 (última versión estable)
+pydantic==2.12.5
+pydantic-settings==2.7.1
+
+# --- VARIABLES DE ENTORNO ---
+python-dotenv==1.2.1
+
+# --- UTILIDADES ---
+# Logging y debugging
+python-multipart==0.0.20
+
+# --- DESARROLLO (OPCIONAL) ---
+# pytest==8.3.4
+# pytest-asyncio==0.25.2
+# httpx==0.28.1
